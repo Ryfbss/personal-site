@@ -1,0 +1,20 @@
+{
+  "rewrites": [
+    {
+      "source": "/md",
+      "destination": "https://hymmd.vercel.app/"
+    },
+    {
+      "source": "/md/:path*",
+      "destination": "https://hymmd.vercel.app/:path*"
+    },
+    {
+      "source": "/mf",
+      "destination": "https://managerial-finance.vercel.app/"
+    },
+    {
+      "source": "/mf/:path*",
+      "destination": "https://managerial-finance.vercel.app/:path*"
+    }
+  ]
+}
